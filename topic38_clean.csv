@@ -1,0 +1,801 @@
+prisoner_id,state,prison,age,education_level,skill_course,course_duration_months,completed,post_release_employed,monthly_income,age_smooth
+1,Uttar Pradesh,Lucknow CJ,18.0,Illiterate,Welding,9,0,0,0.0,22.14375
+2,Maharashtra,Yerwada CP,34.0,Primary,Welding,6,0,1,14500.0,33.825
+3,Tamil Nadu,Puzhal CP,23.0,Secondary,Agriculture,9,1,0,0.0,22.14375
+4,West Bengal,Dum Dum CJ,22.0,Secondary,Tailoring,12,1,1,11400.0,22.14375
+5,Tamil Nadu,Puzhal CP,29.0,Primary,None,0,0,0,0.0,29.3125
+6,West Bengal,Alipore CJ,32.0,Graduate,Welding,12,1,1,19200.0,33.825
+7,Uttar Pradesh,Naini CJ,18.0,Illiterate,Carpentry,9,0,1,11600.0,22.14375
+8,Rajasthan,Jodhpur CJ,38.0,Secondary,None,0,0,0,0.0,37.8375
+9,Uttar Pradesh,Naini CJ,52.0,Illiterate,Tailoring,3,0,0,0.0,46.3875
+10,Maharashtra,Arthur Road,41.0,Secondary,Welding,12,0,1,15900.0,37.8375
+11,Uttar Pradesh,Lucknow CJ,22.0,Secondary,None,0,0,0,0.0,22.14375
+12,Rajasthan,Jaipur CJ,53.0,Secondary,Tailoring,6,1,1,10100.0,46.3875
+13,Rajasthan,Jodhpur CJ,28.0,Graduate,Agriculture,12,1,1,15100.0,29.3125
+14,Uttar Pradesh,Lucknow CJ,28.0,,Tailoring,3,0,1,12100.0,29.3125
+15,Haryana,Hisar CJ,28.0,Illiterate,None,0,0,0,0.0,29.3125
+16,Uttar Pradesh,Bareilly CJ,52.0,Primary,None,0,0,1,6200.0,46.3875
+17,Tamil Nadu,Madurai CP,34.0,Secondary,Agriculture,12,0,0,0.0,33.825
+18,Tamil Nadu,Puzhal CP,27.0,Secondary,None,0,0,1,7400.0,29.3125
+19,Uttar Pradesh,Bareilly CJ,27.0,Primary,Tailoring,9,1,0,0.0,29.3125
+20,Haryana,Hisar CJ,37.0,Secondary,Agriculture,9,0,0,0.0,37.8375
+21,Maharashtra,Yerwada CP,23.0,Illiterate,Computer,9,0,1,13300.0,22.14375
+22,Maharashtra,Yerwada CP,36.0,Illiterate,Agriculture,6,1,1,6700.0,37.8375
+23,Rajasthan,Jaipur CJ,45.0,Primary,None,0,0,1,6700.0,46.3875
+24,Maharashtra,Yerwada CP,29.0,Illiterate,Welding,12,1,0,0.0,29.3125
+25,Uttar Pradesh,Naini CJ,45.0,,Welding,12,1,1,22000.0,46.3875
+26,West Bengal,Dum Dum CJ,34.0,Secondary,Agriculture,12,1,1,9600.0,33.825
+27,Maharashtra,Arthur Road,50.0,Secondary,Welding,12,1,1,21500.0,46.3875
+28,Haryana,Bhondsi CJ,30.0,Primary,Tailoring,9,0,0,0.0,29.3125
+29,West Bengal,Alipore CJ,33.0,Secondary,None,0,0,0,0.0,33.825
+30,Haryana,Bhondsi CJ,26.0,Illiterate,Carpentry,9,1,1,12700.0,22.14375
+31,Maharashtra,Yerwada CP,30.0,Primary,None,0,0,1,8400.0,29.3125
+32,Rajasthan,Jaipur CJ,19.0,Graduate,Tailoring,6,0,0,0.0,22.14375
+33,Uttar Pradesh,Naini CJ,36.0,Primary,None,0,0,0,0.0,37.8375
+34,Haryana,Hisar CJ,27.0,Graduate,Welding,3,1,1,16200.0,29.3125
+35,Maharashtra,Yerwada CP,24.0,Secondary,Computer,12,1,0,0.0,22.14375
+36,West Bengal,Dum Dum CJ,41.0,Illiterate,Agriculture,6,1,1,10100.0,46.3875
+37,Uttar Pradesh,Bareilly CJ,41.0,Secondary,Carpentry,12,0,0,0.0,46.3875
+38,Rajasthan,Jodhpur CJ,38.0,Secondary,Carpentry,12,1,1,14400.0,37.8375
+39,Tamil Nadu,Madurai CP,33.0,,None,0,0,0,0.0,33.825
+40,Tamil Nadu,Puzhal CP,45.0,Secondary,Tailoring,6,1,1,11800.0,46.3875
+41,Uttar Pradesh,Naini CJ,48.0,Secondary,Tailoring,3,0,1,10600.0,46.3875
+42,Rajasthan,Jodhpur CJ,43.0,Secondary,None,0,0,0,0.0,46.3875
+43,Tamil Nadu,Puzhal CP,18.0,Illiterate,None,0,0,0,0.0,22.14375
+44,Uttar Pradesh,Lucknow CJ,35.0,Primary,Welding,9,0,0,0.0,33.825
+45,Maharashtra,Nagpur CP,23.0,Primary,Carpentry,6,0,0,0.0,22.14375
+46,West Bengal,Alipore CJ,30.0,Primary,None,0,0,1,8200.0,29.3125
+47,West Bengal,Dum Dum CJ,39.0,Primary,Carpentry,6,0,0,0.0,37.8375
+48,Maharashtra,Nagpur CP,45.0,Illiterate,Welding,12,0,0,0.0,46.3875
+49,Rajasthan,Jodhpur CJ,26.0,Primary,Tailoring,3,0,1,7500.0,22.14375
+50,Uttar Pradesh,Lucknow CJ,32.0,Illiterate,Agriculture,3,1,0,0.0,29.3125
+51,Rajasthan,Jaipur CJ,30.0,Secondary,Carpentry,9,0,0,0.0,29.3125
+52,Uttar Pradesh,Naini CJ,42.0,Illiterate,Agriculture,6,0,0,0.0,46.3875
+53,Rajasthan,Jaipur CJ,36.0,Secondary,None,0,0,0,0.0,37.8375
+54,Uttar Pradesh,Naini CJ,38.0,Secondary,Tailoring,3,1,1,8000.0,37.8375
+55,Tamil Nadu,Madurai CP,23.0,Secondary,Tailoring,6,1,1,9800.0,22.14375
+56,Uttar Pradesh,Bareilly CJ,28.0,Secondary,Welding,12,0,0,0.0,29.3125
+57,Tamil Nadu,Madurai CP,25.0,Illiterate,Welding,3,0,1,13100.0,22.14375
+58,West Bengal,Alipore CJ,29.0,Illiterate,None,0,0,0,0.0,29.3125
+59,Rajasthan,Jodhpur CJ,36.0,,Computer,9,1,1,17900.0,37.8375
+60,Uttar Pradesh,Lucknow CJ,34.0,Illiterate,Tailoring,6,0,0,0.0,33.825
+61,West Bengal,Dum Dum CJ,37.0,Illiterate,None,0,0,0,0.0,37.8375
+62,Tamil Nadu,Madurai CP,37.0,Graduate,Tailoring,6,0,1,12000.0,37.8375
+63,West Bengal,Alipore CJ,48.0,Secondary,None,0,0,1,8400.0,46.3875
+64,Uttar Pradesh,Naini CJ,37.0,Secondary,None,0,0,0,0.0,37.8375
+65,Tamil Nadu,Madurai CP,42.0,Secondary,Welding,3,1,1,15500.0,46.3875
+66,Uttar Pradesh,Bareilly CJ,46.0,Primary,Welding,3,0,1,12800.0,46.3875
+67,Tamil Nadu,Madurai CP,30.0,,Agriculture,3,1,1,10300.0,29.3125
+68,Maharashtra,Yerwada CP,34.0,Illiterate,Tailoring,12,0,0,0.0,33.825
+69,Uttar Pradesh,Lucknow CJ,18.0,Illiterate,Carpentry,12,0,0,0.0,22.14375
+70,Maharashtra,Nagpur CP,41.0,Primary,None,0,0,0,0.0,46.3875
+71,Uttar Pradesh,Naini CJ,34.0,Graduate,Welding,6,0,1,25500.0,33.825
+72,Tamil Nadu,Puzhal CP,49.0,Illiterate,Welding,12,0,1,11100.0,46.3875
+73,West Bengal,Dum Dum CJ,27.0,Secondary,Agriculture,9,0,0,0.0,29.3125
+74,Maharashtra,Nagpur CP,21.0,Illiterate,None,0,0,0,0.0,22.14375
+75,Haryana,Hisar CJ,32.0,Graduate,Carpentry,6,1,1,15700.0,33.825
+76,Maharashtra,Arthur Road,24.0,Illiterate,None,0,0,0,0.0,22.14375
+77,Uttar Pradesh,Lucknow CJ,38.0,Illiterate,None,0,0,0,0.0,37.8375
+78,Maharashtra,Nagpur CP,53.0,Secondary,Carpentry,3,0,1,10600.0,46.3875
+79,West Bengal,Dum Dum CJ,24.0,Primary,None,0,0,0,0.0,22.14375
+80,Haryana,Hisar CJ,30.0,Primary,Tailoring,3,0,0,0.0,29.3125
+81,Tamil Nadu,Madurai CP,28.0,Illiterate,Computer,6,1,1,13500.0,29.3125
+82,Haryana,Hisar CJ,28.0,Secondary,Computer,6,0,1,16800.0,29.3125
+83,Rajasthan,Jaipur CJ,35.0,Primary,Carpentry,12,1,0,0.0,33.825
+84,Uttar Pradesh,Naini CJ,44.0,Illiterate,None,0,0,0,0.0,46.3875
+85,Uttar Pradesh,Lucknow CJ,30.0,Illiterate,Carpentry,12,1,1,13800.0,29.3125
+86,Uttar Pradesh,Lucknow CJ,31.0,Illiterate,None,0,0,1,6800.0,29.3125
+87,Maharashtra,Arthur Road,48.0,Primary,Welding,9,1,1,15300.0,46.3875
+88,Tamil Nadu,Madurai CP,34.0,Illiterate,Welding,12,1,1,25500.0,33.825
+89,Rajasthan,Jaipur CJ,31.0,Primary,Agriculture,9,0,0,0.0,29.3125
+90,Maharashtra,Nagpur CP,32.0,Secondary,None,0,0,1,6700.0,33.825
+91,Uttar Pradesh,Naini CJ,32.0,Secondary,None,0,0,0,0.0,33.825
+92,Rajasthan,Jaipur CJ,33.0,Illiterate,Carpentry,9,0,0,0.0,33.825
+93,Uttar Pradesh,Bareilly CJ,28.0,Graduate,None,0,0,1,8100.0,29.3125
+94,Tamil Nadu,Madurai CP,37.0,Primary,None,0,0,0,0.0,37.8375
+95,Maharashtra,Arthur Road,37.0,Illiterate,Welding,3,0,0,0.0,37.8375
+96,Maharashtra,Arthur Road,41.0,Primary,None,0,0,0,0.0,46.3875
+97,Rajasthan,Jaipur CJ,39.0,Graduate,None,0,0,0,0.0,37.8375
+98,Rajasthan,Jaipur CJ,22.0,,None,0,0,0,0.0,22.14375
+99,Tamil Nadu,Puzhal CP,24.0,Illiterate,Carpentry,6,1,0,0.0,22.14375
+100,Maharashtra,Nagpur CP,18.0,Illiterate,None,0,0,0,0.0,22.14375
+101,West Bengal,Alipore CJ,33.0,Graduate,None,0,0,0,0.0,33.825
+102,Haryana,Bhondsi CJ,39.0,Illiterate,Computer,3,0,0,0.0,37.8375
+103,West Bengal,Alipore CJ,26.0,Secondary,None,0,0,1,7400.0,22.14375
+104,Haryana,Bhondsi CJ,43.0,Primary,None,0,0,0,0.0,46.3875
+105,Maharashtra,Arthur Road,35.0,Illiterate,None,0,0,1,7000.0,33.825
+106,Haryana,Hisar CJ,34.0,Secondary,Agriculture,6,1,0,0.0,33.825
+107,Haryana,Hisar CJ,38.0,Graduate,None,0,0,1,7900.0,37.8375
+108,Uttar Pradesh,Lucknow CJ,41.0,Illiterate,Carpentry,3,1,1,11600.0,46.3875
+109,Haryana,Hisar CJ,20.0,Graduate,Tailoring,12,1,1,12900.0,22.14375
+110,Rajasthan,Jodhpur CJ,47.0,,None,0,0,0,0.0,46.3875
+111,West Bengal,Alipore CJ,41.0,Primary,Computer,3,0,0,0.0,46.3875
+112,Tamil Nadu,Puzhal CP,35.0,,Welding,12,1,1,18300.0,33.825
+113,Maharashtra,Nagpur CP,40.0,Primary,Carpentry,12,1,0,0.0,37.8375
+114,Maharashtra,Arthur Road,37.0,Primary,Welding,3,0,0,0.0,37.8375
+115,Haryana,Bhondsi CJ,28.0,Primary,Computer,12,1,1,12700.0,29.3125
+116,Tamil Nadu,Madurai CP,33.0,Illiterate,Agriculture,3,0,0,0.0,33.825
+117,Tamil Nadu,Madurai CP,46.0,Primary,None,0,0,0,0.0,46.3875
+118,Tamil Nadu,Madurai CP,39.0,Secondary,Computer,12,0,1,19700.0,37.8375
+119,Maharashtra,Arthur Road,34.0,Secondary,Computer,6,1,1,22100.0,33.825
+120,Haryana,Bhondsi CJ,34.0,Secondary,None,0,0,0,0.0,33.825
+121,Tamil Nadu,Puzhal CP,38.0,,Welding,9,1,1,13500.0,37.8375
+122,Haryana,Bhondsi CJ,35.0,Secondary,Welding,9,1,1,22500.0,33.825
+123,Maharashtra,Arthur Road,34.0,Secondary,Welding,9,1,1,19100.0,33.825
+124,Maharashtra,Arthur Road,39.0,Primary,Tailoring,12,0,0,0.0,37.8375
+125,Uttar Pradesh,Bareilly CJ,33.0,Illiterate,None,0,0,0,0.0,33.825
+126,Maharashtra,Yerwada CP,38.0,Secondary,Agriculture,3,0,0,0.0,37.8375
+127,Tamil Nadu,Madurai CP,36.0,Illiterate,Carpentry,9,1,1,12500.0,37.8375
+128,Rajasthan,Jodhpur CJ,44.0,Secondary,Welding,12,1,1,20700.0,46.3875
+129,Tamil Nadu,Puzhal CP,38.0,Illiterate,None,0,0,0,0.0,37.8375
+130,Rajasthan,Jodhpur CJ,38.0,Graduate,None,0,0,1,7700.0,37.8375
+131,Rajasthan,Jaipur CJ,27.0,Secondary,None,0,0,0,0.0,22.14375
+132,Haryana,Hisar CJ,35.0,Illiterate,None,0,0,0,0.0,33.825
+133,Tamil Nadu,Puzhal CP,34.0,Graduate,None,0,0,1,6300.0,33.825
+134,Maharashtra,Arthur Road,40.0,Primary,Welding,9,1,1,17300.0,37.8375
+135,Haryana,Hisar CJ,28.0,Illiterate,Welding,3,0,1,12700.0,29.3125
+136,Rajasthan,Jodhpur CJ,26.0,Secondary,Welding,12,0,1,14300.0,22.14375
+137,Uttar Pradesh,Lucknow CJ,25.0,Secondary,Carpentry,9,1,0,0.0,22.14375
+138,Rajasthan,Jodhpur CJ,22.0,Graduate,Agriculture,3,1,1,11900.0,22.14375
+139,Maharashtra,Yerwada CP,25.0,Graduate,None,0,0,0,0.0,22.14375
+140,Tamil Nadu,Madurai CP,25.0,Illiterate,Welding,12,0,0,0.0,22.14375
+141,West Bengal,Alipore CJ,34.0,Illiterate,None,0,0,1,7900.0,33.825
+142,Uttar Pradesh,Lucknow CJ,35.0,Illiterate,None,0,0,0,0.0,33.825
+143,Maharashtra,Yerwada CP,30.0,Secondary,Welding,3,0,1,15300.0,29.3125
+144,Haryana,Hisar CJ,36.0,Primary,Welding,12,1,1,13700.0,37.8375
+145,Maharashtra,Yerwada CP,33.0,Secondary,Welding,3,1,1,17100.0,33.825
+146,West Bengal,Alipore CJ,33.0,Primary,Welding,6,0,1,15100.0,33.825
+147,Haryana,Hisar CJ,49.0,Illiterate,Welding,9,1,1,13800.0,46.3875
+148,Uttar Pradesh,Bareilly CJ,42.0,Primary,Carpentry,3,1,1,14200.0,46.3875
+149,Uttar Pradesh,Bareilly CJ,34.0,Illiterate,None,0,0,0,0.0,33.825
+150,Haryana,Hisar CJ,35.0,Primary,Welding,12,1,1,13000.0,33.825
+151,Uttar Pradesh,Naini CJ,34.0,Illiterate,None,0,0,0,0.0,33.825
+152,Tamil Nadu,Madurai CP,35.0,Primary,Computer,3,0,0,0.0,33.825
+153,Maharashtra,Nagpur CP,29.0,Primary,None,0,0,1,7800.0,29.3125
+154,Maharashtra,Nagpur CP,18.0,Graduate,Agriculture,3,0,1,6800.0,22.14375
+155,Uttar Pradesh,Lucknow CJ,39.0,Illiterate,Tailoring,9,0,0,0.0,37.8375
+156,Tamil Nadu,Madurai CP,34.0,Secondary,Welding,3,1,1,16200.0,33.825
+157,Haryana,Hisar CJ,27.0,Illiterate,Agriculture,3,0,1,8700.0,29.3125
+158,Haryana,Hisar CJ,55.0,Graduate,Carpentry,9,1,1,22100.0,46.3875
+159,Tamil Nadu,Madurai CP,50.0,Primary,Tailoring,6,0,1,7900.0,46.3875
+160,Rajasthan,Jodhpur CJ,45.0,Primary,Carpentry,12,1,1,13700.0,46.3875
+161,Maharashtra,Yerwada CP,35.0,Primary,None,0,0,1,6600.0,37.8375
+162,Rajasthan,Jodhpur CJ,39.0,Secondary,None,0,0,0,0.0,37.8375
+163,Uttar Pradesh,Naini CJ,34.0,Illiterate,None,0,0,1,7100.0,33.825
+164,Tamil Nadu,Puzhal CP,34.0,Illiterate,Tailoring,3,0,0,0.0,33.825
+165,Tamil Nadu,Madurai CP,23.0,Graduate,None,0,0,0,0.0,22.14375
+166,Uttar Pradesh,Lucknow CJ,37.0,Secondary,Carpentry,3,1,1,13600.0,37.8375
+167,Uttar Pradesh,Lucknow CJ,22.0,Illiterate,Carpentry,9,1,1,8600.0,22.14375
+168,Uttar Pradesh,Lucknow CJ,35.0,Secondary,Welding,9,0,1,16500.0,33.825
+169,Haryana,Hisar CJ,35.0,Secondary,Carpentry,6,1,0,0.0,37.8375
+170,Maharashtra,Nagpur CP,31.0,Secondary,Agriculture,9,1,1,13200.0,29.3125
+171,Uttar Pradesh,Lucknow CJ,33.0,Illiterate,Welding,9,1,1,12200.0,33.825
+172,Uttar Pradesh,Bareilly CJ,18.0,Illiterate,Tailoring,6,0,1,9600.0,22.14375
+173,Rajasthan,Jaipur CJ,36.0,Primary,Welding,3,1,0,0.0,37.8375
+174,Maharashtra,Yerwada CP,30.0,Illiterate,Computer,12,1,1,16500.0,29.3125
+175,Tamil Nadu,Madurai CP,31.0,Secondary,Computer,6,0,0,0.0,29.3125
+176,Haryana,Bhondsi CJ,49.0,Secondary,Carpentry,9,1,1,12800.0,46.3875
+177,West Bengal,Dum Dum CJ,38.0,,Computer,12,1,1,19900.0,37.8375
+178,Tamil Nadu,Puzhal CP,32.0,Illiterate,Agriculture,12,1,1,6900.0,33.825
+179,Haryana,Bhondsi CJ,18.0,Secondary,Computer,12,1,1,20900.0,22.14375
+180,Maharashtra,Yerwada CP,31.0,Secondary,Tailoring,9,1,1,12000.0,29.3125
+181,Rajasthan,Jodhpur CJ,34.0,Secondary,Welding,3,0,0,0.0,33.825
+182,Maharashtra,Arthur Road,40.0,Secondary,Tailoring,12,1,1,12100.0,37.8375
+183,Rajasthan,Jodhpur CJ,37.0,Illiterate,Tailoring,9,1,1,9500.0,37.8375
+184,Maharashtra,Nagpur CP,34.0,,None,0,0,0,0.0,33.825
+185,West Bengal,Alipore CJ,39.0,Secondary,Agriculture,9,1,1,10600.0,37.8375
+186,Rajasthan,Jaipur CJ,29.0,Secondary,Tailoring,3,1,1,8400.0,29.3125
+187,Tamil Nadu,Madurai CP,26.0,Illiterate,Tailoring,6,1,0,0.0,22.14375
+188,Tamil Nadu,Madurai CP,36.0,Secondary,Welding,6,1,1,13900.0,37.8375
+189,Tamil Nadu,Madurai CP,31.0,Illiterate,None,0,0,0,0.0,29.3125
+190,Tamil Nadu,Madurai CP,27.0,Illiterate,Computer,12,1,1,17600.0,29.3125
+191,Rajasthan,Jodhpur CJ,27.0,,None,0,0,1,6200.0,29.3125
+192,Tamil Nadu,Madurai CP,35.0,Primary,Carpentry,6,0,1,11400.0,33.825
+193,Maharashtra,Nagpur CP,47.0,Secondary,None,0,0,1,25500.0,46.3875
+194,Haryana,Bhondsi CJ,27.0,Primary,Tailoring,3,1,1,7300.0,29.3125
+195,Maharashtra,Arthur Road,42.0,Primary,None,0,0,1,8800.0,46.3875
+196,Uttar Pradesh,Bareilly CJ,33.0,Graduate,Welding,9,1,1,13500.0,33.825
+197,Maharashtra,Arthur Road,39.0,Primary,Computer,6,1,0,0.0,37.8375
+198,Haryana,Bhondsi CJ,40.0,,Computer,6,1,1,16800.0,37.8375
+199,West Bengal,Alipore CJ,29.0,Primary,None,0,0,1,8900.0,29.3125
+200,Maharashtra,Nagpur CP,36.0,Secondary,Agriculture,6,0,0,0.0,37.8375
+201,Tamil Nadu,Madurai CP,33.0,Illiterate,None,0,0,0,0.0,33.825
+202,West Bengal,Dum Dum CJ,30.0,Illiterate,Carpentry,12,1,0,0.0,29.3125
+203,Tamil Nadu,Madurai CP,30.0,Graduate,Computer,12,1,1,23200.0,29.3125
+204,Haryana,Bhondsi CJ,38.0,Primary,None,0,0,1,7600.0,37.8375
+205,West Bengal,Alipore CJ,26.0,Secondary,Carpentry,6,0,1,14500.0,22.14375
+206,Tamil Nadu,Madurai CP,38.0,Primary,None,0,0,1,8000.0,37.8375
+207,Rajasthan,Jodhpur CJ,35.0,Illiterate,None,0,0,0,0.0,33.825
+208,Uttar Pradesh,Lucknow CJ,34.0,Primary,None,0,0,0,0.0,33.825
+209,Tamil Nadu,Puzhal CP,20.0,Secondary,None,0,0,0,0.0,22.14375
+210,Maharashtra,Arthur Road,48.0,Illiterate,Agriculture,9,1,0,0.0,46.3875
+211,Uttar Pradesh,Naini CJ,36.0,Graduate,None,0,0,0,0.0,37.8375
+212,Uttar Pradesh,Bareilly CJ,24.0,Secondary,Agriculture,6,0,0,0.0,22.14375
+213,Uttar Pradesh,Bareilly CJ,34.0,Secondary,Computer,12,0,1,19700.0,33.825
+214,Tamil Nadu,Puzhal CP,46.0,Primary,None,0,0,0,0.0,46.3875
+215,Tamil Nadu,Puzhal CP,36.0,Secondary,Welding,6,0,0,0.0,37.8375
+216,Maharashtra,Arthur Road,22.0,Illiterate,Welding,6,1,1,9900.0,22.14375
+217,West Bengal,Dum Dum CJ,28.0,Secondary,None,0,0,1,6600.0,29.3125
+218,Tamil Nadu,Madurai CP,27.0,Illiterate,Agriculture,9,1,0,0.0,22.14375
+219,Maharashtra,Yerwada CP,31.0,Secondary,Welding,3,0,0,0.0,29.3125
+220,Maharashtra,Arthur Road,35.0,Illiterate,Tailoring,3,0,0,0.0,33.825
+221,Maharashtra,Arthur Road,24.0,Secondary,Tailoring,6,0,0,0.0,22.14375
+222,Uttar Pradesh,Naini CJ,28.0,Illiterate,Welding,12,0,1,10900.0,29.3125
+223,Tamil Nadu,Puzhal CP,30.0,Illiterate,None,0,0,1,6800.0,29.3125
+224,Rajasthan,Jodhpur CJ,38.0,Illiterate,Computer,9,0,1,15500.0,37.8375
+225,Uttar Pradesh,Bareilly CJ,19.0,Secondary,Computer,12,1,1,20400.0,22.14375
+226,Maharashtra,Yerwada CP,51.0,Primary,None,0,0,1,6200.0,46.3875
+227,Tamil Nadu,Puzhal CP,18.0,Secondary,Carpentry,9,1,1,16500.0,22.14375
+228,Haryana,Hisar CJ,37.0,Secondary,Welding,3,0,0,0.0,37.8375
+229,Uttar Pradesh,Bareilly CJ,28.0,Primary,None,0,0,0,0.0,29.3125
+230,Uttar Pradesh,Lucknow CJ,25.0,Secondary,None,0,0,1,7700.0,22.14375
+231,Haryana,Hisar CJ,44.0,Secondary,None,0,0,0,0.0,46.3875
+232,Uttar Pradesh,Lucknow CJ,27.0,Primary,None,0,0,0,0.0,29.3125
+233,Tamil Nadu,Puzhal CP,46.0,Graduate,Carpentry,9,1,1,17700.0,46.3875
+234,Maharashtra,Nagpur CP,48.0,Illiterate,Agriculture,12,1,1,8000.0,46.3875
+235,Tamil Nadu,Puzhal CP,52.0,Primary,Tailoring,3,1,1,9400.0,46.3875
+236,Tamil Nadu,Puzhal CP,38.0,Illiterate,Computer,12,1,0,0.0,37.8375
+237,Rajasthan,Jaipur CJ,36.0,Secondary,Carpentry,6,0,0,0.0,37.8375
+238,Tamil Nadu,Madurai CP,29.0,Graduate,None,0,0,1,9400.0,29.3125
+239,West Bengal,Alipore CJ,28.0,Secondary,None,0,0,0,0.0,29.3125
+240,Uttar Pradesh,Lucknow CJ,38.0,Primary,None,0,0,1,7900.0,37.8375
+241,Tamil Nadu,Puzhal CP,30.0,Illiterate,Welding,9,0,1,14500.0,29.3125
+242,West Bengal,Dum Dum CJ,35.0,Primary,Agriculture,9,1,0,0.0,33.825
+243,Haryana,Bhondsi CJ,30.0,Illiterate,Computer,3,0,0,0.0,29.3125
+244,Rajasthan,Jaipur CJ,34.0,Primary,Carpentry,12,1,0,0.0,33.825
+245,Haryana,Bhondsi CJ,31.0,Secondary,None,0,0,1,10300.0,29.3125
+246,Maharashtra,Arthur Road,18.0,Secondary,Carpentry,12,1,1,13700.0,22.14375
+247,Tamil Nadu,Madurai CP,46.0,Graduate,None,0,0,1,7500.0,46.3875
+248,Rajasthan,Jaipur CJ,18.0,Primary,Tailoring,3,0,0,0.0,22.14375
+249,Rajasthan,Jodhpur CJ,42.0,Secondary,Agriculture,9,0,0,0.0,46.3875
+250,Tamil Nadu,Madurai CP,53.0,Illiterate,Tailoring,3,0,0,0.0,46.3875
+251,Rajasthan,Jaipur CJ,39.0,Primary,Welding,12,1,1,15900.0,37.8375
+252,Tamil Nadu,Puzhal CP,18.0,Graduate,Computer,3,1,1,17800.0,22.14375
+253,Uttar Pradesh,Naini CJ,21.0,Primary,Welding,9,1,1,17700.0,22.14375
+254,Uttar Pradesh,Lucknow CJ,35.0,Primary,None,0,0,1,9200.0,33.825
+255,Tamil Nadu,Madurai CP,34.0,Primary,Welding,9,0,0,0.0,33.825
+256,Rajasthan,Jodhpur CJ,26.0,Primary,None,0,0,1,5900.0,22.14375
+257,Uttar Pradesh,Lucknow CJ,50.0,Primary,Computer,9,1,1,18400.0,46.3875
+258,Uttar Pradesh,Lucknow CJ,45.0,Illiterate,Welding,9,1,1,9700.0,46.3875
+259,Rajasthan,Jaipur CJ,39.0,Illiterate,None,0,0,0,0.0,37.8375
+260,Uttar Pradesh,Naini CJ,37.0,Secondary,None,0,0,1,8900.0,37.8375
+261,Tamil Nadu,Puzhal CP,34.0,Illiterate,Welding,9,0,0,0.0,33.825
+262,Rajasthan,Jodhpur CJ,37.0,Primary,Agriculture,9,1,1,12100.0,37.8375
+263,Uttar Pradesh,Naini CJ,43.0,Secondary,Welding,3,0,1,14900.0,46.3875
+264,Tamil Nadu,Madurai CP,31.0,Illiterate,Computer,3,1,1,17600.0,29.3125
+265,Uttar Pradesh,Lucknow CJ,34.0,Graduate,None,0,0,0,0.0,33.825
+266,West Bengal,Alipore CJ,33.0,Primary,Agriculture,9,0,0,0.0,33.825
+267,Tamil Nadu,Madurai CP,26.0,Illiterate,None,0,0,0,0.0,22.14375
+268,Uttar Pradesh,Naini CJ,27.0,Illiterate,Agriculture,3,0,0,0.0,29.3125
+269,Maharashtra,Yerwada CP,29.0,,None,0,0,0,0.0,29.3125
+270,Haryana,Bhondsi CJ,29.0,Secondary,Agriculture,3,0,1,11000.0,29.3125
+271,Uttar Pradesh,Lucknow CJ,29.0,Primary,None,0,0,1,6600.0,29.3125
+272,West Bengal,Dum Dum CJ,33.0,Primary,Welding,6,1,1,15500.0,33.825
+273,Rajasthan,Jaipur CJ,43.0,Primary,None,0,0,0,0.0,46.3875
+274,Haryana,Hisar CJ,35.0,Graduate,Agriculture,3,0,1,10900.0,37.8375
+275,Tamil Nadu,Puzhal CP,34.0,Graduate,None,0,0,1,9100.0,33.825
+276,Maharashtra,Nagpur CP,39.0,Illiterate,None,0,0,0,0.0,37.8375
+277,Maharashtra,Yerwada CP,42.0,Illiterate,None,0,0,0,0.0,46.3875
+278,Tamil Nadu,Madurai CP,40.0,Graduate,Tailoring,12,1,1,15200.0,37.8375
+279,Uttar Pradesh,Lucknow CJ,35.0,Primary,Tailoring,3,1,1,12000.0,33.825
+280,Tamil Nadu,Madurai CP,46.0,Secondary,Welding,6,1,1,18100.0,46.3875
+281,Uttar Pradesh,Naini CJ,31.0,Illiterate,Computer,3,1,1,16300.0,29.3125
+282,Tamil Nadu,Puzhal CP,47.0,Illiterate,Computer,12,0,1,16000.0,46.3875
+283,Uttar Pradesh,Lucknow CJ,30.0,Illiterate,Welding,6,0,0,0.0,29.3125
+284,Haryana,Hisar CJ,30.0,Illiterate,Tailoring,12,1,1,9100.0,29.3125
+285,Uttar Pradesh,Bareilly CJ,18.0,Graduate,None,0,0,0,0.0,22.14375
+286,West Bengal,Alipore CJ,35.0,Secondary,Agriculture,6,0,0,0.0,33.825
+287,Rajasthan,Jaipur CJ,30.0,Illiterate,None,0,0,0,0.0,29.3125
+288,Tamil Nadu,Puzhal CP,38.0,Secondary,Tailoring,9,0,0,0.0,37.8375
+289,Maharashtra,Yerwada CP,23.0,Secondary,Welding,12,1,1,15600.0,22.14375
+290,West Bengal,Dum Dum CJ,38.0,Secondary,Carpentry,9,1,1,12600.0,37.8375
+291,Tamil Nadu,Puzhal CP,32.0,,Welding,6,0,1,12600.0,29.3125
+292,Maharashtra,Yerwada CP,31.0,Secondary,Welding,6,0,0,0.0,29.3125
+293,Maharashtra,Nagpur CP,46.0,Illiterate,Tailoring,6,1,1,8700.0,46.3875
+294,Tamil Nadu,Puzhal CP,50.0,Secondary,None,0,0,0,0.0,46.3875
+295,Maharashtra,Nagpur CP,22.0,Illiterate,Agriculture,9,1,1,7800.0,22.14375
+296,Rajasthan,Jaipur CJ,27.0,Illiterate,Computer,6,0,1,13100.0,29.3125
+297,Uttar Pradesh,Naini CJ,23.0,Graduate,None,0,0,0,0.0,22.14375
+298,Uttar Pradesh,Bareilly CJ,49.0,Primary,Agriculture,3,1,1,9100.0,46.3875
+299,Rajasthan,Jaipur CJ,41.0,Illiterate,None,0,0,0,0.0,46.3875
+300,Uttar Pradesh,Lucknow CJ,34.0,Secondary,Tailoring,12,0,1,12900.0,33.825
+301,Maharashtra,Arthur Road,34.0,Graduate,Carpentry,9,1,1,14200.0,33.825
+302,Maharashtra,Nagpur CP,33.0,Secondary,None,0,0,0,0.0,33.825
+303,Rajasthan,Jaipur CJ,49.0,Primary,None,0,0,0,0.0,46.3875
+304,Uttar Pradesh,Naini CJ,41.0,Secondary,Agriculture,9,1,1,10400.0,46.3875
+305,Uttar Pradesh,Lucknow CJ,30.0,Illiterate,Agriculture,9,1,1,8300.0,29.3125
+306,Rajasthan,Jaipur CJ,22.0,Primary,Welding,3,0,1,9600.0,22.14375
+307,Haryana,Hisar CJ,36.0,Secondary,Carpentry,6,0,1,15400.0,37.8375
+308,West Bengal,Alipore CJ,36.0,Primary,Agriculture,9,0,0,0.0,37.8375
+309,West Bengal,Dum Dum CJ,53.0,Graduate,Carpentry,9,0,1,17300.0,46.3875
+310,Tamil Nadu,Madurai CP,41.0,Primary,Tailoring,3,1,1,10300.0,46.3875
+311,Tamil Nadu,Madurai CP,47.0,Secondary,None,0,0,1,6300.0,46.3875
+312,Maharashtra,Yerwada CP,33.0,Primary,Computer,12,1,1,18300.0,33.825
+313,Uttar Pradesh,Bareilly CJ,31.0,Secondary,Computer,6,0,0,0.0,29.3125
+314,West Bengal,Alipore CJ,42.0,Secondary,Agriculture,3,1,0,0.0,46.3875
+315,West Bengal,Alipore CJ,29.0,Primary,Computer,6,1,1,17800.0,29.3125
+316,Rajasthan,Jodhpur CJ,41.0,Primary,Tailoring,12,0,0,0.0,37.8375
+317,Uttar Pradesh,Naini CJ,34.0,Secondary,Agriculture,6,1,0,0.0,33.825
+318,Haryana,Bhondsi CJ,26.0,Primary,Computer,12,1,1,25500.0,22.14375
+319,Tamil Nadu,Madurai CP,39.0,Primary,None,0,0,0,0.0,37.8375
+320,Tamil Nadu,Madurai CP,18.0,Primary,None,0,0,1,5600.0,22.14375
+321,Rajasthan,Jodhpur CJ,36.0,Graduate,Welding,9,1,1,21400.0,37.8375
+322,Uttar Pradesh,Naini CJ,30.0,Secondary,Carpentry,9,1,0,0.0,29.3125
+323,West Bengal,Alipore CJ,22.0,Primary,None,0,0,0,0.0,22.14375
+324,Uttar Pradesh,Lucknow CJ,37.0,Primary,None,0,0,0,0.0,37.8375
+325,Rajasthan,Jaipur CJ,34.0,Secondary,None,0,0,0,0.0,33.825
+326,West Bengal,Dum Dum CJ,34.0,Primary,Tailoring,9,1,0,0.0,33.825
+327,West Bengal,Dum Dum CJ,31.0,Primary,None,0,0,1,7900.0,29.3125
+328,West Bengal,Dum Dum CJ,23.0,,Agriculture,12,1,0,0.0,22.14375
+329,Maharashtra,Arthur Road,38.0,Primary,None,0,0,0,0.0,37.8375
+330,Haryana,Bhondsi CJ,29.0,Illiterate,Computer,3,1,1,12400.0,29.3125
+331,Uttar Pradesh,Lucknow CJ,42.0,Illiterate,Tailoring,9,0,0,0.0,46.3875
+332,Uttar Pradesh,Naini CJ,35.0,Illiterate,Computer,3,0,1,18500.0,33.825
+333,Uttar Pradesh,Lucknow CJ,25.0,Secondary,Welding,3,0,1,16300.0,22.14375
+334,Maharashtra,Arthur Road,34.0,Secondary,Tailoring,12,1,0,0.0,33.825
+335,West Bengal,Alipore CJ,24.0,Primary,None,0,0,0,0.0,22.14375
+336,Uttar Pradesh,Bareilly CJ,31.0,Illiterate,Tailoring,9,1,1,11800.0,29.3125
+337,Maharashtra,Arthur Road,40.0,,Agriculture,6,1,1,12300.0,37.8375
+338,Maharashtra,Arthur Road,58.0,Graduate,None,0,0,1,6500.0,46.3875
+339,Tamil Nadu,Puzhal CP,32.0,Primary,None,0,0,1,6300.0,33.825
+340,Uttar Pradesh,Naini CJ,31.0,Primary,Welding,9,1,1,14800.0,29.3125
+341,Maharashtra,Arthur Road,23.0,Graduate,Computer,9,0,1,17100.0,22.14375
+342,Uttar Pradesh,Naini CJ,46.0,Illiterate,Agriculture,3,1,0,0.0,46.3875
+343,Uttar Pradesh,Bareilly CJ,33.0,Illiterate,Computer,6,0,1,16900.0,33.825
+344,Tamil Nadu,Madurai CP,30.0,Primary,Agriculture,6,0,0,0.0,29.3125
+345,Tamil Nadu,Madurai CP,50.0,Secondary,Agriculture,9,1,1,8600.0,46.3875
+346,Haryana,Hisar CJ,30.0,Primary,Computer,12,1,1,18300.0,29.3125
+347,Maharashtra,Arthur Road,24.0,Primary,Tailoring,12,0,0,0.0,22.14375
+348,West Bengal,Alipore CJ,28.0,Secondary,Tailoring,3,0,1,9500.0,29.3125
+349,Rajasthan,Jaipur CJ,20.0,Secondary,None,0,0,0,0.0,22.14375
+350,Rajasthan,Jodhpur CJ,41.0,Primary,None,0,0,1,8300.0,46.3875
+351,West Bengal,Alipore CJ,31.0,Secondary,Computer,9,1,1,18500.0,29.3125
+352,Uttar Pradesh,Lucknow CJ,34.0,Primary,Computer,6,1,1,16200.0,33.825
+353,Uttar Pradesh,Bareilly CJ,22.0,Illiterate,None,0,0,0,0.0,22.14375
+354,West Bengal,Dum Dum CJ,38.0,Illiterate,Agriculture,3,0,1,7300.0,37.8375
+355,West Bengal,Dum Dum CJ,34.0,Secondary,None,0,0,0,0.0,33.825
+356,Uttar Pradesh,Naini CJ,33.0,Secondary,Agriculture,9,1,1,10400.0,33.825
+357,Maharashtra,Nagpur CP,24.0,Illiterate,None,0,0,0,0.0,22.14375
+358,Uttar Pradesh,Lucknow CJ,39.0,Illiterate,Tailoring,3,0,0,0.0,37.8375
+359,Maharashtra,Yerwada CP,18.0,Secondary,None,0,0,1,8700.0,22.14375
+360,Rajasthan,Jaipur CJ,38.0,Secondary,None,0,0,0,0.0,37.8375
+361,Rajasthan,Jodhpur CJ,18.0,Illiterate,Agriculture,6,1,1,10000.0,22.14375
+362,West Bengal,Alipore CJ,33.0,Secondary,Tailoring,12,1,0,0.0,33.825
+363,Maharashtra,Nagpur CP,29.0,Illiterate,Carpentry,12,0,1,10100.0,29.3125
+364,Haryana,Bhondsi CJ,48.0,Graduate,Carpentry,12,1,1,15300.0,46.3875
+365,Tamil Nadu,Madurai CP,26.0,Secondary,Tailoring,9,1,1,11100.0,22.14375
+366,Rajasthan,Jaipur CJ,39.0,Primary,Tailoring,9,1,1,8900.0,37.8375
+367,Maharashtra,Nagpur CP,32.0,Illiterate,Welding,3,0,0,0.0,33.825
+368,West Bengal,Alipore CJ,52.0,Secondary,None,0,0,1,9000.0,46.3875
+369,West Bengal,Dum Dum CJ,42.0,Illiterate,Tailoring,3,0,0,0.0,46.3875
+370,Rajasthan,Jaipur CJ,38.0,Secondary,Tailoring,9,0,0,0.0,37.8375
+371,Rajasthan,Jaipur CJ,21.0,Illiterate,Agriculture,12,1,1,8100.0,22.14375
+372,Uttar Pradesh,Bareilly CJ,34.0,Primary,Welding,9,0,0,0.0,33.825
+373,Uttar Pradesh,Bareilly CJ,30.0,Primary,Tailoring,6,0,0,0.0,29.3125
+374,Tamil Nadu,Madurai CP,35.0,Illiterate,Welding,12,1,0,0.0,33.825
+375,Uttar Pradesh,Naini CJ,33.0,Primary,Tailoring,3,1,1,11400.0,33.825
+376,West Bengal,Alipore CJ,27.0,Illiterate,None,0,0,1,4700.0,29.3125
+377,Maharashtra,Arthur Road,35.0,,None,0,0,1,9000.0,33.825
+378,Maharashtra,Nagpur CP,26.0,Secondary,Welding,3,0,1,15200.0,22.14375
+379,Rajasthan,Jodhpur CJ,30.0,Secondary,Agriculture,12,1,1,14100.0,29.3125
+380,West Bengal,Dum Dum CJ,18.0,Illiterate,Tailoring,3,1,0,0.0,22.14375
+381,West Bengal,Alipore CJ,35.0,Illiterate,Computer,12,1,1,15300.0,33.825
+382,West Bengal,Alipore CJ,25.0,Secondary,Carpentry,3,1,1,10800.0,22.14375
+383,Uttar Pradesh,Naini CJ,37.0,Secondary,None,0,0,1,6200.0,37.8375
+384,Uttar Pradesh,Lucknow CJ,29.0,Primary,Tailoring,6,1,1,13100.0,29.3125
+385,Uttar Pradesh,Lucknow CJ,34.0,Primary,Tailoring,12,1,1,10200.0,33.825
+386,Tamil Nadu,Puzhal CP,54.0,Primary,Welding,6,1,1,15000.0,46.3875
+387,Uttar Pradesh,Naini CJ,40.0,Graduate,None,0,0,1,9000.0,37.8375
+388,Uttar Pradesh,Lucknow CJ,29.0,Secondary,None,0,0,0,0.0,29.3125
+389,Haryana,Hisar CJ,31.0,Graduate,Agriculture,6,0,0,0.0,29.3125
+390,Uttar Pradesh,Naini CJ,34.0,Primary,None,0,0,1,8900.0,33.825
+391,Maharashtra,Nagpur CP,33.0,Illiterate,Welding,12,1,0,0.0,33.825
+392,Maharashtra,Arthur Road,31.0,Primary,Computer,3,1,1,19000.0,29.3125
+393,Haryana,Hisar CJ,35.0,Illiterate,Computer,9,1,1,18000.0,33.825
+394,Rajasthan,Jodhpur CJ,45.0,Graduate,Welding,6,1,1,19500.0,46.3875
+395,Maharashtra,Arthur Road,47.0,Secondary,None,0,0,0,0.0,46.3875
+396,Tamil Nadu,Madurai CP,48.0,Primary,Carpentry,6,1,1,15800.0,46.3875
+397,Maharashtra,Yerwada CP,44.0,Graduate,Computer,12,1,1,21300.0,46.3875
+398,Rajasthan,Jaipur CJ,36.0,,None,0,0,0,0.0,37.8375
+399,Maharashtra,Arthur Road,44.0,Primary,Welding,3,1,1,17300.0,46.3875
+400,Uttar Pradesh,Naini CJ,37.0,Graduate,Welding,3,0,1,15300.0,37.8375
+401,Tamil Nadu,Madurai CP,36.0,Graduate,None,0,0,1,10000.0,37.8375
+402,Uttar Pradesh,Lucknow CJ,31.0,Illiterate,Tailoring,3,0,0,0.0,29.3125
+403,Uttar Pradesh,Lucknow CJ,47.0,Primary,None,0,0,0,0.0,46.3875
+404,Haryana,Hisar CJ,32.0,Graduate,None,0,0,1,10000.0,33.825
+405,Haryana,Hisar CJ,29.0,Illiterate,Tailoring,6,1,1,11000.0,29.3125
+406,Uttar Pradesh,Bareilly CJ,27.0,Illiterate,None,0,0,1,5500.0,29.3125
+407,Haryana,Bhondsi CJ,27.0,Primary,Carpentry,9,1,1,12600.0,29.3125
+408,Tamil Nadu,Madurai CP,46.0,Primary,Tailoring,6,0,0,0.0,46.3875
+409,Tamil Nadu,Puzhal CP,40.0,Graduate,Agriculture,3,0,1,10100.0,37.8375
+410,Rajasthan,Jodhpur CJ,27.0,Primary,Agriculture,3,1,1,7100.0,29.3125
+411,Maharashtra,Arthur Road,38.0,Primary,None,0,0,1,6200.0,37.8375
+412,Tamil Nadu,Puzhal CP,40.0,Primary,Tailoring,3,1,1,7300.0,37.8375
+413,Maharashtra,Arthur Road,29.0,Primary,Carpentry,3,1,0,0.0,29.3125
+414,Haryana,Hisar CJ,28.0,Primary,Carpentry,12,1,1,11900.0,29.3125
+415,Tamil Nadu,Puzhal CP,21.0,Graduate,Carpentry,12,1,1,17500.0,22.14375
+416,Haryana,Bhondsi CJ,35.0,Primary,Computer,12,1,1,16200.0,33.825
+417,Uttar Pradesh,Lucknow CJ,23.0,Secondary,Tailoring,9,1,1,13900.0,22.14375
+418,Uttar Pradesh,Lucknow CJ,38.0,Secondary,Carpentry,6,0,1,13400.0,37.8375
+419,Uttar Pradesh,Bareilly CJ,41.0,Graduate,Agriculture,12,0,1,10000.0,46.3875
+420,Tamil Nadu,Madurai CP,30.0,Primary,Carpentry,3,0,0,0.0,29.3125
+421,Tamil Nadu,Puzhal CP,30.0,Illiterate,None,0,0,0,0.0,29.3125
+422,Uttar Pradesh,Naini CJ,44.0,Secondary,None,0,0,1,8000.0,46.3875
+423,Maharashtra,Nagpur CP,35.0,Illiterate,None,0,0,0,0.0,33.825
+424,Rajasthan,Jodhpur CJ,47.0,Secondary,Tailoring,9,1,0,0.0,46.3875
+425,Uttar Pradesh,Bareilly CJ,20.0,,Welding,12,0,1,11300.0,22.14375
+426,Uttar Pradesh,Naini CJ,38.0,Secondary,Carpentry,6,0,0,0.0,37.8375
+427,Tamil Nadu,Madurai CP,29.0,Illiterate,Agriculture,9,0,0,0.0,29.3125
+428,Rajasthan,Jodhpur CJ,18.0,Secondary,None,0,0,0,0.0,22.14375
+429,Uttar Pradesh,Lucknow CJ,33.0,Secondary,Carpentry,3,0,1,12600.0,33.825
+430,Maharashtra,Nagpur CP,29.0,Secondary,Carpentry,3,0,1,11400.0,29.3125
+431,Tamil Nadu,Madurai CP,41.0,Secondary,None,0,0,0,0.0,46.3875
+432,Haryana,Hisar CJ,36.0,Illiterate,Welding,6,0,0,0.0,37.8375
+433,Haryana,Hisar CJ,40.0,Illiterate,None,0,0,0,0.0,37.8375
+434,Tamil Nadu,Puzhal CP,40.0,Illiterate,Computer,6,0,1,17500.0,37.8375
+435,Uttar Pradesh,Naini CJ,29.0,Illiterate,Carpentry,6,1,0,0.0,29.3125
+436,Tamil Nadu,Madurai CP,22.0,Illiterate,None,0,0,1,7900.0,22.14375
+437,Haryana,Bhondsi CJ,33.0,Secondary,None,0,0,0,0.0,33.825
+438,Haryana,Hisar CJ,44.0,Secondary,Tailoring,3,1,0,0.0,46.3875
+439,Tamil Nadu,Madurai CP,43.0,Primary,Carpentry,9,1,1,14400.0,46.3875
+440,West Bengal,Alipore CJ,26.0,Secondary,None,0,0,1,6700.0,22.14375
+441,Uttar Pradesh,Bareilly CJ,35.0,Graduate,Carpentry,9,0,0,0.0,37.8375
+442,Uttar Pradesh,Lucknow CJ,43.0,Graduate,None,0,0,0,0.0,46.3875
+443,Rajasthan,Jodhpur CJ,34.0,Illiterate,Computer,6,1,1,17100.0,33.825
+444,Tamil Nadu,Puzhal CP,56.0,Secondary,Computer,12,1,1,18500.0,46.3875
+445,Maharashtra,Yerwada CP,18.0,Illiterate,Tailoring,3,0,1,9300.0,22.14375
+446,Tamil Nadu,Puzhal CP,19.0,Illiterate,Agriculture,12,1,0,0.0,22.14375
+447,Uttar Pradesh,Bareilly CJ,18.0,Primary,None,0,0,0,0.0,22.14375
+448,Uttar Pradesh,Naini CJ,44.0,Secondary,Agriculture,9,0,0,0.0,46.3875
+449,Uttar Pradesh,Lucknow CJ,27.0,Illiterate,None,0,0,0,0.0,29.3125
+450,Maharashtra,Yerwada CP,31.0,Secondary,None,0,0,0,0.0,29.3125
+451,Maharashtra,Arthur Road,35.0,Primary,Tailoring,12,0,1,8500.0,37.8375
+452,Rajasthan,Jodhpur CJ,57.0,Illiterate,Welding,9,0,1,12000.0,46.3875
+453,Tamil Nadu,Madurai CP,20.0,Illiterate,Agriculture,3,1,1,6700.0,22.14375
+454,Uttar Pradesh,Lucknow CJ,34.0,Secondary,None,0,0,1,7000.0,33.825
+455,Uttar Pradesh,Bareilly CJ,27.0,Secondary,Tailoring,9,0,0,0.0,29.3125
+456,Maharashtra,Arthur Road,25.0,Secondary,None,0,0,0,0.0,22.14375
+457,Uttar Pradesh,Bareilly CJ,38.0,Primary,Computer,12,1,1,20500.0,37.8375
+458,Haryana,Hisar CJ,32.0,Illiterate,Computer,12,0,0,0.0,33.825
+459,Uttar Pradesh,Bareilly CJ,27.0,Secondary,Computer,6,1,0,0.0,29.3125
+460,Rajasthan,Jodhpur CJ,33.0,Graduate,Agriculture,3,0,1,11900.0,33.825
+461,Uttar Pradesh,Lucknow CJ,45.0,Primary,Computer,6,1,0,0.0,46.3875
+462,Tamil Nadu,Puzhal CP,30.0,Primary,Tailoring,6,1,1,8800.0,29.3125
+463,Maharashtra,Yerwada CP,34.0,Primary,None,0,0,1,6600.0,33.825
+464,Uttar Pradesh,Naini CJ,38.0,Illiterate,Agriculture,3,1,1,8000.0,37.8375
+465,Haryana,Hisar CJ,35.0,Primary,Carpentry,6,1,1,19600.0,37.8375
+466,Rajasthan,Jaipur CJ,47.0,Illiterate,Agriculture,6,1,1,7400.0,46.3875
+467,Tamil Nadu,Puzhal CP,33.0,Secondary,Carpentry,3,0,0,0.0,33.825
+468,Uttar Pradesh,Naini CJ,33.0,Graduate,None,0,0,1,10500.0,33.825
+469,Haryana,Hisar CJ,27.0,Secondary,Tailoring,9,0,0,0.0,29.3125
+470,West Bengal,Alipore CJ,18.0,Illiterate,Agriculture,3,1,0,0.0,22.14375
+471,Rajasthan,Jaipur CJ,36.0,Graduate,None,0,0,1,6900.0,37.8375
+472,Rajasthan,Jodhpur CJ,26.0,Illiterate,None,0,0,0,0.0,22.14375
+473,Tamil Nadu,Madurai CP,30.0,Secondary,None,0,0,0,0.0,29.3125
+474,Tamil Nadu,Puzhal CP,36.0,Primary,Agriculture,12,1,1,9400.0,37.8375
+475,West Bengal,Alipore CJ,43.0,Primary,Tailoring,12,1,0,0.0,46.3875
+476,Tamil Nadu,Puzhal CP,37.0,Illiterate,Agriculture,12,1,1,9300.0,37.8375
+477,West Bengal,Alipore CJ,49.0,Illiterate,None,0,0,1,7100.0,46.3875
+478,Uttar Pradesh,Lucknow CJ,35.0,Primary,None,0,0,0,0.0,33.825
+479,West Bengal,Alipore CJ,44.0,Primary,None,0,0,1,8000.0,46.3875
+480,Maharashtra,Arthur Road,25.0,Primary,None,0,0,0,0.0,22.14375
+481,West Bengal,Alipore CJ,18.0,Illiterate,None,0,0,0,0.0,22.14375
+482,Maharashtra,Arthur Road,48.0,Secondary,None,0,0,1,8700.0,46.3875
+483,Uttar Pradesh,Bareilly CJ,46.0,Primary,Welding,6,0,0,0.0,46.3875
+484,Rajasthan,Jodhpur CJ,37.0,Secondary,Tailoring,9,1,0,0.0,37.8375
+485,Uttar Pradesh,Bareilly CJ,37.0,Secondary,Agriculture,9,0,1,9000.0,37.8375
+486,Uttar Pradesh,Lucknow CJ,33.0,Primary,Agriculture,12,1,1,9900.0,33.825
+487,Tamil Nadu,Madurai CP,34.0,Secondary,Welding,3,0,1,12200.0,33.825
+488,Tamil Nadu,Madurai CP,34.0,Illiterate,None,0,0,0,0.0,33.825
+489,Uttar Pradesh,Bareilly CJ,30.0,Secondary,Agriculture,12,0,1,9600.0,29.3125
+490,West Bengal,Alipore CJ,35.0,Primary,None,0,0,0,0.0,33.825
+491,West Bengal,Alipore CJ,41.0,Primary,None,0,0,1,9400.0,37.8375
+492,Uttar Pradesh,Lucknow CJ,40.0,Secondary,Carpentry,12,0,0,0.0,37.8375
+493,Rajasthan,Jaipur CJ,18.0,Secondary,Computer,9,0,1,20400.0,22.14375
+494,Rajasthan,Jodhpur CJ,28.0,Illiterate,Computer,3,1,1,17000.0,29.3125
+495,Uttar Pradesh,Naini CJ,28.0,,Welding,12,1,1,16000.0,29.3125
+496,Tamil Nadu,Puzhal CP,59.0,Secondary,Agriculture,12,1,0,0.0,46.3875
+497,West Bengal,Alipore CJ,33.0,Illiterate,Welding,6,0,1,11600.0,33.825
+498,Uttar Pradesh,Lucknow CJ,35.0,Primary,Computer,3,1,0,0.0,33.825
+499,West Bengal,Dum Dum CJ,36.0,Primary,Carpentry,12,1,1,13000.0,37.8375
+500,Tamil Nadu,Puzhal CP,47.0,Illiterate,Carpentry,12,0,0,0.0,46.3875
+501,Haryana,Bhondsi CJ,18.0,Secondary,Computer,6,1,0,0.0,22.14375
+502,Maharashtra,Nagpur CP,36.0,Primary,Agriculture,9,0,0,0.0,37.8375
+503,Uttar Pradesh,Bareilly CJ,40.0,Primary,None,0,0,0,0.0,37.8375
+504,Uttar Pradesh,Bareilly CJ,18.0,Secondary,None,0,0,0,0.0,22.14375
+505,Uttar Pradesh,Lucknow CJ,25.0,,Agriculture,6,1,1,8400.0,22.14375
+506,Tamil Nadu,Madurai CP,36.0,,Agriculture,12,1,0,0.0,37.8375
+507,Maharashtra,Nagpur CP,38.0,Graduate,Computer,6,1,1,24500.0,37.8375
+508,Haryana,Hisar CJ,24.0,Secondary,Agriculture,3,0,0,0.0,22.14375
+509,Uttar Pradesh,Bareilly CJ,23.0,Illiterate,None,0,0,0,0.0,22.14375
+510,Rajasthan,Jodhpur CJ,34.0,Primary,None,0,0,0,0.0,33.825
+511,Haryana,Hisar CJ,36.0,,Computer,12,0,0,0.0,37.8375
+512,Uttar Pradesh,Bareilly CJ,28.0,Illiterate,Tailoring,9,1,1,8700.0,29.3125
+513,West Bengal,Alipore CJ,33.0,Primary,Agriculture,3,0,1,7500.0,33.825
+514,West Bengal,Alipore CJ,32.0,Graduate,Computer,6,0,1,25500.0,29.3125
+515,Uttar Pradesh,Lucknow CJ,35.0,Secondary,Computer,9,1,1,18000.0,33.825
+516,Maharashtra,Nagpur CP,43.0,Secondary,Computer,3,1,1,21500.0,46.3875
+517,Tamil Nadu,Puzhal CP,18.0,Primary,Agriculture,12,1,0,0.0,22.14375
+518,West Bengal,Dum Dum CJ,39.0,Illiterate,Carpentry,6,0,0,0.0,37.8375
+519,Tamil Nadu,Puzhal CP,28.0,Secondary,Agriculture,6,0,0,0.0,29.3125
+520,Uttar Pradesh,Naini CJ,18.0,Primary,None,0,0,0,0.0,22.14375
+521,Maharashtra,Nagpur CP,34.0,Secondary,Tailoring,12,0,1,10100.0,33.825
+522,Tamil Nadu,Puzhal CP,43.0,Secondary,Welding,12,0,0,0.0,46.3875
+523,West Bengal,Alipore CJ,49.0,Primary,None,0,0,0,0.0,46.3875
+524,Rajasthan,Jodhpur CJ,41.0,,Agriculture,6,0,1,6600.0,37.8375
+525,Tamil Nadu,Puzhal CP,36.0,Illiterate,Carpentry,9,1,1,10300.0,37.8375
+526,Haryana,Bhondsi CJ,24.0,Graduate,None,0,0,1,8300.0,22.14375
+527,Uttar Pradesh,Bareilly CJ,43.0,Secondary,Tailoring,3,1,1,11800.0,46.3875
+528,Maharashtra,Arthur Road,35.0,Illiterate,Computer,3,1,1,19000.0,33.825
+529,Uttar Pradesh,Lucknow CJ,37.0,Primary,None,0,0,1,7400.0,37.8375
+530,Maharashtra,Yerwada CP,19.0,Secondary,Carpentry,12,1,1,14000.0,22.14375
+531,Rajasthan,Jaipur CJ,23.0,Illiterate,Tailoring,9,1,1,9200.0,22.14375
+532,Maharashtra,Yerwada CP,26.0,Graduate,Tailoring,12,1,1,12300.0,22.14375
+533,Haryana,Hisar CJ,39.0,Illiterate,None,0,0,1,6700.0,37.8375
+534,Tamil Nadu,Madurai CP,34.0,Illiterate,Carpentry,3,0,1,10000.0,33.825
+535,Maharashtra,Yerwada CP,30.0,Primary,None,0,0,1,6500.0,29.3125
+536,Uttar Pradesh,Lucknow CJ,33.0,Secondary,Carpentry,6,1,1,15600.0,33.825
+537,Maharashtra,Arthur Road,42.0,Illiterate,Carpentry,12,0,0,0.0,46.3875
+538,Maharashtra,Arthur Road,56.0,Graduate,Carpentry,12,1,1,17100.0,46.3875
+539,Uttar Pradesh,Bareilly CJ,44.0,Illiterate,Tailoring,12,0,0,0.0,46.3875
+540,Haryana,Hisar CJ,33.0,Primary,None,0,0,1,8700.0,33.825
+541,Rajasthan,Jaipur CJ,37.0,Secondary,Computer,9,0,1,19700.0,37.8375
+542,West Bengal,Dum Dum CJ,42.0,Primary,Tailoring,3,0,1,9500.0,46.3875
+543,Maharashtra,Yerwada CP,46.0,Secondary,None,0,0,0,0.0,46.3875
+544,Haryana,Hisar CJ,37.0,Secondary,Carpentry,3,0,1,11000.0,37.8375
+545,Rajasthan,Jodhpur CJ,18.0,Primary,Carpentry,6,1,1,12500.0,22.14375
+546,Uttar Pradesh,Bareilly CJ,29.0,Secondary,Agriculture,6,0,1,8800.0,29.3125
+547,Uttar Pradesh,Bareilly CJ,32.0,Illiterate,Agriculture,6,0,1,8000.0,33.825
+548,Uttar Pradesh,Naini CJ,44.0,Primary,Agriculture,6,0,0,0.0,46.3875
+549,Maharashtra,Yerwada CP,24.0,Secondary,Tailoring,3,0,1,10900.0,22.14375
+550,Uttar Pradesh,Bareilly CJ,50.0,Illiterate,None,0,0,0,0.0,46.3875
+551,Maharashtra,Yerwada CP,35.0,Primary,Tailoring,9,0,0,0.0,33.825
+552,Tamil Nadu,Puzhal CP,20.0,Secondary,Computer,9,1,1,20800.0,22.14375
+553,Haryana,Bhondsi CJ,19.0,Graduate,Carpentry,6,0,1,13500.0,22.14375
+554,Maharashtra,Arthur Road,31.0,Secondary,None,0,0,0,0.0,29.3125
+555,Uttar Pradesh,Bareilly CJ,21.0,Primary,Welding,6,0,1,19300.0,22.14375
+556,West Bengal,Alipore CJ,34.0,Secondary,Tailoring,9,0,0,0.0,33.825
+557,Rajasthan,Jaipur CJ,34.0,Primary,Tailoring,3,0,0,0.0,33.825
+558,Maharashtra,Yerwada CP,30.0,Secondary,Tailoring,12,0,0,0.0,29.3125
+559,Uttar Pradesh,Lucknow CJ,30.0,Illiterate,Tailoring,9,0,0,0.0,29.3125
+560,Uttar Pradesh,Lucknow CJ,39.0,,Computer,9,1,1,25500.0,37.8375
+561,Uttar Pradesh,Naini CJ,43.0,Primary,Welding,9,1,1,16000.0,46.3875
+562,Maharashtra,Arthur Road,26.0,Primary,Welding,3,0,1,15000.0,22.14375
+563,Haryana,Bhondsi CJ,31.0,Secondary,None,0,0,1,7800.0,29.3125
+564,Haryana,Hisar CJ,19.0,Primary,Agriculture,3,1,0,0.0,22.14375
+565,Uttar Pradesh,Naini CJ,33.0,Illiterate,None,0,0,0,0.0,33.825
+566,Uttar Pradesh,Lucknow CJ,36.0,Secondary,Computer,12,0,0,0.0,37.8375
+567,Uttar Pradesh,Bareilly CJ,49.0,Primary,Welding,9,1,1,22600.0,46.3875
+568,Maharashtra,Nagpur CP,29.0,Illiterate,Agriculture,12,1,1,6800.0,29.3125
+569,Uttar Pradesh,Lucknow CJ,27.0,Primary,Welding,9,0,1,15000.0,22.14375
+570,West Bengal,Alipore CJ,27.0,,Agriculture,9,0,1,7800.0,22.14375
+571,West Bengal,Dum Dum CJ,32.0,Secondary,None,0,0,0,0.0,29.3125
+572,Uttar Pradesh,Lucknow CJ,29.0,Illiterate,None,0,0,1,6200.0,29.3125
+573,Tamil Nadu,Madurai CP,32.0,Graduate,Agriculture,12,1,1,13100.0,29.3125
+574,Rajasthan,Jodhpur CJ,35.0,Secondary,Carpentry,6,0,1,11800.0,33.825
+575,Rajasthan,Jodhpur CJ,34.0,Illiterate,None,0,0,0,0.0,33.825
+576,Uttar Pradesh,Bareilly CJ,37.0,,Tailoring,3,0,0,0.0,37.8375
+577,Tamil Nadu,Puzhal CP,46.0,Primary,None,0,0,0,0.0,46.3875
+578,Rajasthan,Jodhpur CJ,34.0,Secondary,None,0,0,0,0.0,33.825
+579,Maharashtra,Arthur Road,39.0,Illiterate,None,0,0,1,6100.0,37.8375
+580,West Bengal,Alipore CJ,30.0,Primary,Agriculture,3,1,1,10000.0,29.3125
+581,Uttar Pradesh,Bareilly CJ,23.0,Primary,None,0,0,0,0.0,22.14375
+582,Tamil Nadu,Madurai CP,28.0,Illiterate,Tailoring,12,1,0,0.0,29.3125
+583,Tamil Nadu,Madurai CP,38.0,Primary,Computer,9,0,1,17200.0,37.8375
+584,Uttar Pradesh,Bareilly CJ,42.0,Primary,Agriculture,12,1,1,8300.0,46.3875
+585,West Bengal,Alipore CJ,42.0,Secondary,Agriculture,9,0,0,0.0,46.3875
+586,Haryana,Bhondsi CJ,40.0,Illiterate,Computer,12,0,0,0.0,37.8375
+587,Rajasthan,Jaipur CJ,44.0,Illiterate,Computer,6,0,0,0.0,46.3875
+588,Uttar Pradesh,Bareilly CJ,23.0,Illiterate,None,0,0,1,6100.0,22.14375
+589,Rajasthan,Jodhpur CJ,25.0,Primary,Welding,12,1,1,11800.0,22.14375
+590,Tamil Nadu,Puzhal CP,41.0,Illiterate,Carpentry,3,0,1,10200.0,37.8375
+591,Maharashtra,Arthur Road,35.0,Secondary,None,0,0,1,9100.0,33.825
+592,Tamil Nadu,Puzhal CP,48.0,Secondary,Agriculture,12,0,1,9100.0,46.3875
+593,Rajasthan,Jaipur CJ,61.0,Illiterate,Tailoring,6,0,0,0.0,46.3875
+594,Tamil Nadu,Madurai CP,34.0,Secondary,None,0,0,1,10000.0,33.825
+595,Maharashtra,Yerwada CP,26.0,Primary,Agriculture,9,0,1,12100.0,22.14375
+596,Rajasthan,Jaipur CJ,18.0,Illiterate,Tailoring,3,0,1,6900.0,22.14375
+597,West Bengal,Dum Dum CJ,39.0,,Tailoring,6,1,1,10300.0,37.8375
+598,Uttar Pradesh,Bareilly CJ,35.0,Illiterate,Carpentry,6,0,0,0.0,33.825
+599,Tamil Nadu,Puzhal CP,31.0,Secondary,None,0,0,0,0.0,29.3125
+600,Rajasthan,Jodhpur CJ,27.0,Graduate,Computer,3,1,1,23200.0,29.3125
+601,Maharashtra,Yerwada CP,41.0,Illiterate,Computer,12,0,0,0.0,37.8375
+602,Tamil Nadu,Madurai CP,36.0,Illiterate,Agriculture,3,1,1,7200.0,37.8375
+603,Tamil Nadu,Madurai CP,34.0,Primary,None,0,0,0,0.0,33.825
+604,Tamil Nadu,Puzhal CP,28.0,Graduate,Tailoring,12,1,1,14000.0,29.3125
+605,Maharashtra,Yerwada CP,27.0,Primary,Welding,12,1,1,20000.0,29.3125
+606,Haryana,Hisar CJ,48.0,,None,0,0,0,0.0,46.3875
+607,Rajasthan,Jodhpur CJ,26.0,Illiterate,Tailoring,12,0,0,0.0,22.14375
+608,Maharashtra,Arthur Road,38.0,Primary,None,0,0,0,0.0,37.8375
+609,Rajasthan,Jaipur CJ,47.0,Graduate,Computer,6,0,1,19400.0,46.3875
+610,Haryana,Hisar CJ,34.0,Primary,Tailoring,9,0,0,0.0,33.825
+611,Uttar Pradesh,Bareilly CJ,34.0,Primary,Tailoring,3,0,0,0.0,33.825
+612,Uttar Pradesh,Lucknow CJ,24.0,Primary,Tailoring,12,0,1,9600.0,22.14375
+613,Uttar Pradesh,Bareilly CJ,34.0,Primary,Tailoring,12,1,0,0.0,33.825
+614,Haryana,Bhondsi CJ,32.0,Illiterate,Computer,9,0,1,17400.0,29.3125
+615,Tamil Nadu,Puzhal CP,30.0,Illiterate,Tailoring,9,0,1,7200.0,29.3125
+616,Tamil Nadu,Puzhal CP,38.0,Primary,None,0,0,0,0.0,37.8375
+617,Tamil Nadu,Madurai CP,43.0,Secondary,None,0,0,0,0.0,46.3875
+618,Maharashtra,Arthur Road,26.0,Graduate,None,0,0,0,0.0,22.14375
+619,West Bengal,Alipore CJ,32.0,Graduate,Tailoring,3,0,0,0.0,29.3125
+620,West Bengal,Dum Dum CJ,28.0,Primary,Welding,3,1,1,12800.0,29.3125
+621,West Bengal,Alipore CJ,39.0,Primary,None,0,0,0,0.0,37.8375
+622,Uttar Pradesh,Naini CJ,28.0,Secondary,Tailoring,3,0,1,9300.0,29.3125
+623,Rajasthan,Jodhpur CJ,22.0,Secondary,Tailoring,6,1,1,11600.0,22.14375
+624,Uttar Pradesh,Bareilly CJ,30.0,Illiterate,Carpentry,6,0,0,0.0,29.3125
+625,West Bengal,Alipore CJ,27.0,Secondary,Tailoring,6,1,1,10800.0,22.14375
+626,Uttar Pradesh,Bareilly CJ,23.0,Secondary,None,0,0,0,0.0,22.14375
+627,Haryana,Hisar CJ,40.0,,Tailoring,3,0,1,11900.0,37.8375
+628,Rajasthan,Jodhpur CJ,37.0,Illiterate,Tailoring,6,1,1,7400.0,37.8375
+629,Haryana,Hisar CJ,37.0,Graduate,Carpentry,3,0,1,14700.0,37.8375
+630,Maharashtra,Nagpur CP,24.0,Secondary,None,0,0,0,0.0,22.14375
+631,Tamil Nadu,Madurai CP,33.0,Illiterate,None,0,0,1,5100.0,33.825
+632,Uttar Pradesh,Naini CJ,40.0,Illiterate,Carpentry,3,1,1,11100.0,37.8375
+633,Rajasthan,Jodhpur CJ,45.0,Primary,Tailoring,9,1,0,0.0,46.3875
+634,Uttar Pradesh,Bareilly CJ,39.0,Primary,Agriculture,3,0,1,11900.0,37.8375
+635,Maharashtra,Arthur Road,19.0,Primary,None,0,0,1,7800.0,22.14375
+636,Rajasthan,Jaipur CJ,47.0,Secondary,None,0,0,0,0.0,46.3875
+637,Tamil Nadu,Madurai CP,33.0,Primary,Tailoring,3,1,1,10200.0,33.825
+638,Rajasthan,Jodhpur CJ,30.0,Primary,Computer,6,1,0,0.0,29.3125
+639,Rajasthan,Jaipur CJ,39.0,Illiterate,Computer,3,0,0,0.0,37.8375
+640,Tamil Nadu,Puzhal CP,36.0,Secondary,None,0,0,1,8200.0,37.8375
+641,Uttar Pradesh,Naini CJ,41.0,Secondary,None,0,0,0,0.0,37.8375
+642,Rajasthan,Jodhpur CJ,41.0,Primary,Agriculture,6,1,1,7100.0,37.8375
+643,Maharashtra,Nagpur CP,18.0,Illiterate,Carpentry,6,0,1,9800.0,22.14375
+644,Uttar Pradesh,Lucknow CJ,37.0,Primary,Carpentry,3,0,0,0.0,37.8375
+645,Haryana,Bhondsi CJ,31.0,Illiterate,Welding,12,0,1,14500.0,29.3125
+646,Uttar Pradesh,Naini CJ,37.0,Secondary,None,0,0,0,0.0,37.8375
+647,Maharashtra,Nagpur CP,48.0,Illiterate,Computer,3,1,0,0.0,46.3875
+648,Haryana,Bhondsi CJ,35.0,Graduate,Computer,12,0,0,0.0,37.8375
+649,Haryana,Hisar CJ,18.0,Graduate,Computer,3,1,1,19900.0,22.14375
+650,Uttar Pradesh,Naini CJ,44.0,Graduate,Carpentry,3,0,0,0.0,46.3875
+651,Rajasthan,Jaipur CJ,31.0,Primary,None,0,0,0,0.0,29.3125
+652,Uttar Pradesh,Naini CJ,39.0,Illiterate,Agriculture,12,0,1,8800.0,37.8375
+653,Tamil Nadu,Puzhal CP,33.0,Secondary,None,0,0,1,6400.0,33.825
+654,Maharashtra,Nagpur CP,42.0,Graduate,None,0,0,1,7800.0,46.3875
+655,Maharashtra,Nagpur CP,35.0,Graduate,Tailoring,9,1,1,12000.0,33.825
+656,Haryana,Bhondsi CJ,41.0,Graduate,Agriculture,12,1,1,10300.0,37.8375
+657,Uttar Pradesh,Naini CJ,47.0,Secondary,None,0,0,1,8900.0,46.3875
+658,Haryana,Bhondsi CJ,40.0,Illiterate,None,0,0,0,0.0,37.8375
+659,Uttar Pradesh,Naini CJ,45.0,,Welding,3,0,0,0.0,46.3875
+660,Maharashtra,Arthur Road,43.0,Secondary,Tailoring,9,1,0,0.0,46.3875
+661,Tamil Nadu,Puzhal CP,29.0,Primary,None,0,0,0,0.0,29.3125
+662,Uttar Pradesh,Lucknow CJ,43.0,Secondary,None,0,0,0,0.0,46.3875
+663,Maharashtra,Yerwada CP,19.0,Primary,Welding,12,0,0,0.0,22.14375
+664,Tamil Nadu,Puzhal CP,40.0,Graduate,None,0,0,1,9300.0,37.8375
+665,Uttar Pradesh,Bareilly CJ,33.0,Primary,None,0,0,0,0.0,33.825
+666,Uttar Pradesh,Naini CJ,34.0,Illiterate,Agriculture,12,0,1,6900.0,33.825
+667,Uttar Pradesh,Bareilly CJ,48.0,Secondary,Agriculture,3,1,1,8400.0,46.3875
+668,Uttar Pradesh,Lucknow CJ,42.0,Primary,Agriculture,9,1,1,8500.0,46.3875
+669,Maharashtra,Nagpur CP,52.0,,None,0,0,1,6000.0,46.3875
+670,Uttar Pradesh,Bareilly CJ,25.0,Primary,None,0,0,0,0.0,22.14375
+671,Uttar Pradesh,Naini CJ,32.0,Graduate,Agriculture,12,0,1,10600.0,33.825
+672,Haryana,Hisar CJ,22.0,Graduate,None,0,0,0,0.0,22.14375
+673,Rajasthan,Jodhpur CJ,30.0,Secondary,Tailoring,9,0,0,0.0,29.3125
+674,Uttar Pradesh,Bareilly CJ,26.0,Secondary,None,0,0,1,9000.0,22.14375
+675,Uttar Pradesh,Bareilly CJ,29.0,Graduate,Computer,6,1,1,20000.0,29.3125
+676,Uttar Pradesh,Naini CJ,36.0,Secondary,Welding,12,0,1,17900.0,37.8375
+677,Maharashtra,Nagpur CP,52.0,Primary,Agriculture,9,1,0,0.0,46.3875
+678,West Bengal,Dum Dum CJ,34.0,Primary,Computer,12,0,0,0.0,33.825
+679,Haryana,Bhondsi CJ,50.0,Primary,None,0,0,0,0.0,46.3875
+680,West Bengal,Dum Dum CJ,40.0,Primary,None,0,0,0,0.0,37.8375
+681,Rajasthan,Jaipur CJ,29.0,Graduate,None,0,0,0,0.0,29.3125
+682,West Bengal,Dum Dum CJ,27.0,Secondary,Computer,6,0,0,0.0,29.3125
+683,Uttar Pradesh,Naini CJ,26.0,,Tailoring,9,1,1,8600.0,22.14375
+684,Tamil Nadu,Madurai CP,44.0,Secondary,None,0,0,0,0.0,46.3875
+685,Haryana,Bhondsi CJ,30.0,Secondary,Tailoring,3,0,1,9300.0,29.3125
+686,Tamil Nadu,Madurai CP,38.0,Illiterate,Computer,6,0,0,0.0,37.8375
+687,Maharashtra,Nagpur CP,20.0,Illiterate,Agriculture,3,0,0,0.0,22.14375
+688,Haryana,Hisar CJ,18.0,Illiterate,None,0,0,0,0.0,22.14375
+689,Uttar Pradesh,Naini CJ,32.0,Secondary,Agriculture,12,0,1,8500.0,33.825
+690,Uttar Pradesh,Naini CJ,42.0,Secondary,Tailoring,3,1,1,13700.0,46.3875
+691,Haryana,Bhondsi CJ,24.0,Primary,Computer,9,1,1,17300.0,22.14375
+692,Tamil Nadu,Madurai CP,32.0,Secondary,Tailoring,12,0,0,0.0,33.825
+693,Tamil Nadu,Puzhal CP,31.0,,Tailoring,3,0,0,0.0,29.3125
+694,Rajasthan,Jodhpur CJ,41.0,Secondary,None,0,0,0,0.0,46.3875
+695,Maharashtra,Arthur Road,31.0,Primary,Agriculture,12,0,0,0.0,29.3125
+696,West Bengal,Alipore CJ,26.0,Secondary,None,0,0,0,0.0,22.14375
+697,Tamil Nadu,Puzhal CP,23.0,Primary,None,0,0,1,25500.0,22.14375
+698,Uttar Pradesh,Bareilly CJ,24.0,Secondary,Carpentry,6,0,0,0.0,22.14375
+699,Rajasthan,Jodhpur CJ,41.0,Primary,None,0,0,0,0.0,46.3875
+700,Tamil Nadu,Madurai CP,53.0,Primary,Carpentry,12,0,0,0.0,46.3875
+701,Tamil Nadu,Puzhal CP,31.0,Illiterate,None,0,0,0,0.0,29.3125
+702,Maharashtra,Yerwada CP,24.0,Primary,Agriculture,12,1,1,8100.0,22.14375
+703,Uttar Pradesh,Naini CJ,35.0,Secondary,Agriculture,9,1,1,10100.0,33.825
+704,West Bengal,Alipore CJ,33.0,Secondary,None,0,0,0,0.0,33.825
+705,Rajasthan,Jaipur CJ,25.0,Primary,None,0,0,0,0.0,22.14375
+706,Tamil Nadu,Madurai CP,31.0,Primary,Computer,12,1,1,25500.0,29.3125
+707,Uttar Pradesh,Bareilly CJ,34.0,Primary,Agriculture,6,1,0,0.0,33.825
+708,Uttar Pradesh,Naini CJ,27.0,Primary,None,0,0,1,7000.0,29.3125
+709,Tamil Nadu,Puzhal CP,38.0,Illiterate,None,0,0,0,0.0,37.8375
+710,Haryana,Bhondsi CJ,18.0,Primary,Tailoring,12,0,1,10400.0,22.14375
+711,Uttar Pradesh,Naini CJ,31.0,Primary,None,0,0,0,0.0,29.3125
+712,Maharashtra,Arthur Road,34.0,Secondary,Welding,9,1,1,17000.0,33.825
+713,Rajasthan,Jaipur CJ,41.0,Secondary,Welding,6,0,1,20100.0,46.3875
+714,Haryana,Hisar CJ,35.0,Secondary,Agriculture,3,0,0,0.0,33.825
+715,Uttar Pradesh,Naini CJ,23.0,Primary,None,0,0,1,7000.0,22.14375
+716,Maharashtra,Nagpur CP,50.0,Primary,Tailoring,3,1,1,10500.0,46.3875
+717,Haryana,Hisar CJ,35.0,Graduate,None,0,0,0,0.0,33.825
+718,West Bengal,Dum Dum CJ,23.0,Graduate,Agriculture,3,1,0,0.0,22.14375
+719,Maharashtra,Nagpur CP,23.0,Illiterate,None,0,0,1,6900.0,22.14375
+720,Maharashtra,Nagpur CP,42.0,Primary,Tailoring,3,1,0,0.0,46.3875
+721,Uttar Pradesh,Lucknow CJ,38.0,Primary,Tailoring,12,1,1,9900.0,37.8375
+722,Maharashtra,Arthur Road,36.0,Illiterate,None,0,0,1,5400.0,37.8375
+723,Maharashtra,Arthur Road,38.0,Secondary,Tailoring,6,0,1,11300.0,37.8375
+724,Tamil Nadu,Madurai CP,43.0,Illiterate,Agriculture,12,0,0,0.0,46.3875
+725,Maharashtra,Arthur Road,39.0,Illiterate,Welding,9,1,1,14800.0,37.8375
+726,Tamil Nadu,Madurai CP,35.0,Illiterate,Tailoring,6,1,1,9100.0,37.8375
+727,Maharashtra,Nagpur CP,36.0,Illiterate,Tailoring,12,1,1,10100.0,37.8375
+728,Maharashtra,Nagpur CP,34.0,Graduate,Agriculture,6,0,1,11400.0,33.825
+729,West Bengal,Alipore CJ,28.0,Secondary,Welding,9,0,0,0.0,29.3125
+730,Tamil Nadu,Madurai CP,32.0,Illiterate,None,0,0,1,6700.0,33.825
+731,Maharashtra,Nagpur CP,23.0,Primary,None,0,0,0,0.0,22.14375
+732,Haryana,Bhondsi CJ,38.0,Primary,None,0,0,0,0.0,37.8375
+733,Maharashtra,Arthur Road,28.0,Secondary,Tailoring,6,1,1,14500.0,29.3125
+734,Uttar Pradesh,Bareilly CJ,35.0,Primary,Computer,12,1,0,0.0,37.8375
+735,Uttar Pradesh,Naini CJ,30.0,Illiterate,None,0,0,0,0.0,29.3125
+736,Rajasthan,Jodhpur CJ,31.0,Secondary,Tailoring,6,0,0,0.0,29.3125
+737,Tamil Nadu,Puzhal CP,19.0,Primary,None,0,0,0,0.0,22.14375
+738,Rajasthan,Jaipur CJ,41.0,Primary,Tailoring,6,1,0,0.0,46.3875
+739,Rajasthan,Jodhpur CJ,18.0,Secondary,None,0,0,0,0.0,22.14375
+740,Tamil Nadu,Puzhal CP,22.0,Primary,None,0,0,0,0.0,22.14375
+741,West Bengal,Dum Dum CJ,37.0,Primary,None,0,0,0,0.0,37.8375
+742,Uttar Pradesh,Bareilly CJ,42.0,Graduate,Carpentry,9,1,1,16100.0,46.3875
+743,Rajasthan,Jodhpur CJ,26.0,Illiterate,Agriculture,12,0,0,0.0,22.14375
+744,Haryana,Bhondsi CJ,35.0,Secondary,None,0,0,1,7300.0,33.825
+745,Uttar Pradesh,Lucknow CJ,40.0,Secondary,Carpentry,3,0,1,12900.0,37.8375
+746,Maharashtra,Nagpur CP,36.0,Primary,None,0,0,0,0.0,37.8375
+747,Haryana,Bhondsi CJ,26.0,Illiterate,Tailoring,6,1,1,7100.0,22.14375
+748,Maharashtra,Yerwada CP,40.0,Primary,Tailoring,6,0,1,8600.0,37.8375
+749,Haryana,Bhondsi CJ,45.0,Illiterate,None,0,0,0,0.0,46.3875
+750,Tamil Nadu,Puzhal CP,36.0,Secondary,None,0,0,1,8300.0,37.8375
+751,Uttar Pradesh,Lucknow CJ,32.0,Graduate,None,0,0,1,10200.0,33.825
+752,Uttar Pradesh,Bareilly CJ,32.0,,None,0,0,1,6900.0,33.825
+753,Maharashtra,Yerwada CP,28.0,Graduate,None,0,0,0,0.0,29.3125
+754,Maharashtra,Yerwada CP,41.0,Illiterate,Carpentry,9,0,1,10700.0,46.3875
+755,Uttar Pradesh,Naini CJ,47.0,Illiterate,Agriculture,9,1,1,7600.0,46.3875
+756,Tamil Nadu,Madurai CP,43.0,Illiterate,Agriculture,9,1,1,6000.0,46.3875
+757,Tamil Nadu,Madurai CP,34.0,Primary,Agriculture,12,0,1,9100.0,33.825
+758,West Bengal,Dum Dum CJ,28.0,,None,0,0,1,5600.0,29.3125
+759,Uttar Pradesh,Bareilly CJ,52.0,Secondary,Carpentry,9,0,0,0.0,46.3875
+760,Maharashtra,Nagpur CP,18.0,Secondary,Welding,9,0,1,13400.0,22.14375
+761,West Bengal,Dum Dum CJ,50.0,,Welding,12,0,1,14500.0,46.3875
+762,Tamil Nadu,Madurai CP,51.0,Secondary,Carpentry,6,1,1,21200.0,46.3875
+763,Uttar Pradesh,Bareilly CJ,27.0,Graduate,None,0,0,1,7000.0,29.3125
+764,Haryana,Hisar CJ,52.0,Graduate,Carpentry,3,1,1,16600.0,46.3875
+765,West Bengal,Alipore CJ,19.0,Illiterate,Computer,9,1,1,15400.0,22.14375
+766,Uttar Pradesh,Bareilly CJ,34.0,Illiterate,None,0,0,0,0.0,33.825
+767,Rajasthan,Jodhpur CJ,34.0,Graduate,None,0,0,0,0.0,33.825
+768,Uttar Pradesh,Naini CJ,34.0,Primary,Welding,12,0,1,12300.0,33.825
+769,Tamil Nadu,Madurai CP,38.0,Primary,Tailoring,6,0,0,0.0,37.8375
+770,Rajasthan,Jodhpur CJ,21.0,Illiterate,Agriculture,6,0,0,0.0,22.14375
+771,Haryana,Hisar CJ,21.0,Illiterate,Welding,3,1,1,16200.0,22.14375
+772,Tamil Nadu,Puzhal CP,29.0,Illiterate,Computer,6,1,1,14100.0,29.3125
+773,Rajasthan,Jaipur CJ,45.0,Primary,Tailoring,12,1,1,11500.0,46.3875
+774,Uttar Pradesh,Lucknow CJ,23.0,Secondary,None,0,0,1,6800.0,22.14375
+775,Maharashtra,Yerwada CP,25.0,Secondary,None,0,0,0,0.0,22.14375
+776,Tamil Nadu,Puzhal CP,29.0,Primary,Welding,6,1,1,13500.0,29.3125
+777,Haryana,Bhondsi CJ,34.0,,None,0,0,0,0.0,33.825
+778,Tamil Nadu,Puzhal CP,25.0,Primary,Tailoring,9,1,0,0.0,22.14375
+779,West Bengal,Dum Dum CJ,32.0,Illiterate,Computer,12,1,0,0.0,29.3125
+780,Uttar Pradesh,Naini CJ,29.0,,Carpentry,3,1,1,13100.0,29.3125
+781,Tamil Nadu,Puzhal CP,49.0,Primary,Carpentry,6,0,1,13700.0,46.3875
+782,Rajasthan,Jodhpur CJ,35.0,Secondary,None,0,0,0,0.0,33.825
+783,Tamil Nadu,Madurai CP,21.0,Primary,None,0,0,1,5800.0,22.14375
+784,Haryana,Hisar CJ,31.0,Secondary,Computer,12,0,1,21500.0,29.3125
+785,Haryana,Bhondsi CJ,24.0,Secondary,Agriculture,12,0,1,9000.0,22.14375
+786,West Bengal,Alipore CJ,57.0,Secondary,Computer,3,1,1,25400.0,46.3875
+787,Tamil Nadu,Puzhal CP,56.0,Primary,Welding,6,0,0,0.0,46.3875
+788,Maharashtra,Nagpur CP,35.0,Secondary,Carpentry,9,1,1,16900.0,33.825
+789,Tamil Nadu,Puzhal CP,20.0,Primary,Agriculture,3,0,0,0.0,22.14375
+790,Haryana,Hisar CJ,33.0,Primary,Agriculture,12,1,1,9700.0,33.825
+791,Uttar Pradesh,Naini CJ,42.0,Illiterate,Carpentry,3,1,1,10300.0,46.3875
+792,Tamil Nadu,Madurai CP,26.0,Illiterate,Welding,12,0,1,14400.0,22.14375
+793,West Bengal,Alipore CJ,20.0,Secondary,Welding,9,1,1,13800.0,22.14375
+794,Tamil Nadu,Madurai CP,27.0,Primary,Welding,9,0,1,12100.0,29.3125
+795,West Bengal,Dum Dum CJ,59.0,Primary,Agriculture,6,1,0,0.0,46.3875
+796,Rajasthan,Jaipur CJ,30.0,Illiterate,Agriculture,6,1,1,9400.0,29.3125
+797,West Bengal,Dum Dum CJ,42.0,Illiterate,Computer,9,1,1,15400.0,46.3875
+798,Uttar Pradesh,Bareilly CJ,18.0,Illiterate,None,0,0,0,0.0,22.14375
+799,West Bengal,Dum Dum CJ,35.0,Graduate,None,0,0,0,0.0,33.825
+800,Tamil Nadu,Puzhal CP,34.0,Primary,None,0,0,0,0.0,33.825

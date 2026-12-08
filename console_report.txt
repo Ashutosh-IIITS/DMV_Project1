@@ -1,0 +1,219 @@
+
+========================================================================
+STEP 1: PROBLEM FORMULATION & VERACITY AUDIT
+========================================================================
+Question: Do prison skill-development courses improve post-release employment & income?
+H0: employment rate is the same for trained and untrained prisoners.
+[DATA] No real file in data/real/ -> using seeded synthetic dataset
+Shape: (810, 10) | Exact duplicate rows: 10
+                        Missing  Missing_%
+prisoner_id                   0       0.00
+state                         0       0.00
+prison                        0       0.00
+age                          33       4.07
+education_level              41       5.06
+skill_course                  0       0.00
+course_duration_months        0       0.00
+completed                     0       0.00
+post_release_employed         0       0.00
+monthly_income                0       0.00
+Sentinel 999 in 'age': 5
+
+========================================================================
+STEP 2: CLEANING (sentinels, duplicates, outliers, binning)
+========================================================================
+After de-duplication: 800 rows
+[monthly_income (employed)] Q1=8500.00 Q3=15300.00 IQR=6800.00 fences=[-1700.00, 25500.00]
+[monthly_income (employed)] Z-score outliers: 4 | Tukey IQR outliers: 8
+Winsorised income at upper Tukey fence 25500
+Age smoothed by equal-depth bin means (5 bins) -> column 'age_smooth'
+
+========================================================================
+STEP 2b: MEAN vs kNN IMPUTATION (age)
+========================================================================
+Std of age  -> original(non-missing): 8.759 | mean-imputed: 8.554 | kNN-imputed: 8.592
+Mean imputation shrinks variance; kNN keeps it closer to the original.
+
+========================================================================
+STEP 3: REDUNDANCY ANALYSIS (Pearson r and chi-square)
+========================================================================
+                          age  course_duration_months  completed  monthly_income  post_release_employed
+age                     1.000                   0.025      0.039           0.036                  0.014
+course_duration_months  0.025                   1.000      0.478           0.332                  0.202
+completed               0.039                   0.478      1.000           0.438                  0.345
+monthly_income          0.036                   0.332      0.438           1.000                  0.869
+post_release_employed   0.014                   0.202      0.345           0.869                  1.000
+No pair with |r| > 0.9
+state vs prison: chi2=4000.00, dof=65, p=0.000e+00 -> DEPENDENT
+skill_course vs post_release_employed: chi2=59.60, dof=5, p=1.469e-11 -> DEPENDENT
+completed vs post_release_employed: chi2=93.52, dof=1, p=4.030e-22 -> DEPENDENT
+
+========================================================================
+STEP 4: ONE-WAY ANOVA (income across courses, employed only)
+========================================================================
+F=164.78, p=1.222e-97 -> income differs by course
+              count     mean
+skill_course                
+Computer         64  18628.0
+Welding          78  15597.0
+Carpentry        58  13667.0
+Tailoring        69  10343.0
+Agriculture      69   9301.0
+None             99   7903.0
+
+Employment rate (%) by course:
+skill_course
+Welding        73.6
+Computer       69.6
+Carpentry      64.4
+Agriculture    58.0
+Tailoring      53.9
+None           37.4
+
+Completed vs not-completed employment gap: 35.9 percentage points
+
+========================================================================
+STEP 5: LEAKAGE-FREE PIPELINE (predict post_release_employed)
+========================================================================
+Logistic Regression  5-fold CV F1 on train: 0.674
+Random Forest        5-fold CV F1 on train: 0.628
+
+Winner: Logistic Regression
+Test Accuracy 0.650 | Precision 0.682 | Recall 0.667 | F1 0.674
+               Pred_NotEmp  Pred_Emp
+Actual_NotEmp           46        27
+Actual_Emp              29        58
+
+========================================================================
+STEP 6: DIMENSIONALITY & NUMEROSITY REDUCTION
+========================================================================
+     Eigenvalue  EVR_%  Cumulative_%
+PC1       2.373  47.40         47.40
+PC2       1.020  20.37         67.77
+PC3       0.988  19.74         87.51
+PC4       0.506  10.10         97.61
+PC5       0.119   2.39        100.00
+Minimum components retaining >=95% variance: 4
+Loadings (PC1, PC2):
+                          PC1    PC2
+age                     0.041  0.584
+course_duration_months  0.383  0.525
+completed               0.460  0.362
+monthly_income          0.586 -0.284
+post_release_employed   0.544 -0.414
+
+k-Means prisoner profiles (k=3):
+           n    age  duration  completed    income  employed
+profile                                                     
+0        281  34.35      8.02        1.0  10844.13      0.78
+1        342  33.47      0.68        0.0   3624.56      0.41
+2        177  34.02      8.88        0.0   5946.89      0.45
+
+Sampling comparison (15% sample, n=120):
+              Population_%  SRSWOR_%  Stratified_%
+skill_course                                      
+Agriculture          14.88     15.83         15.00
+Carpentry            11.25      9.17         10.83
+Computer             11.50     12.50         11.67
+None                 33.12     33.33         33.33
+Tailoring            16.00     15.00         15.83
+Welding              13.25     14.17         13.33
+
+========================================================================
+STEP 7: NORMALISATION & SUPERVISED DISCRETISATION
+========================================================================
+Spread of central 90% of values under each scheme (bigger = outlier hurts less):
+Min_Max    0.097
+Z_Score    1.521
+Robust     2.162
+Decimal    0.015
+
+Entropy-optimal cut points for age: [33.5, 47.5]
+                n  target_rate_%
+age                             
+(-inf, 33.5]  373           56.6
+(33.5, 47.5]  371           50.4
+(47.5, inf]    56           69.6
+
+========================================================================
+STEP 8: OLAP OPERATIONS (Prison -> State -> Region)
+========================================================================
+Level 1 (prison):
+                           prisoners  emp_rate  avg_income
+state         prison                                      
+Haryana       Bhondsi CJ          41      65.9      8507.3
+              Hisar CJ            53      56.6      7822.6
+Maharashtra   Arthur Road         54      59.3      7751.9
+              Nagpur CP           48      54.2      6239.6
+              Yerwada CP          42      59.5      7133.3
+Rajasthan     Jaipur CJ           50      36.0      4234.0
+              Jodhpur CJ          59      54.2      6827.1
+Tamil Nadu    Madurai CP          83      57.8      7102.4
+              Puzhal CP           74      54.1      6567.6
+Uttar Pradesh Bareilly CJ         69      46.4      5523.2
+              Lucknow CJ          69      56.5      6587.0
+              Naini CJ            67      62.7      7292.5
+West Bengal   Alipore CJ          53      54.7      6505.7
+              Dum Dum CJ          38      44.7      5244.7
+
+Roll-up -> State:
+               prisoners  emp_rate  avg_income
+state                                         
+Haryana               94      60.6      8121.3
+Maharashtra          144      57.6      7067.4
+Rajasthan            109      45.9      5637.6
+Tamil Nadu           157      56.1      6850.3
+Uttar Pradesh        205      55.1      6459.5
+West Bengal           91      50.5      5979.1
+
+Roll-up -> Region:
+        prisoners  emp_rate  avg_income
+region                                 
+East           91      50.5      5979.1
+North         299      56.9      6981.9
+South         157      56.1      6850.3
+West          253      52.6      6451.4
+
+Drill-down (North -> states):
+               prisoners  emp_rate  avg_income
+state                                         
+Haryana               94      60.6      8121.3
+Uttar Pradesh        205      55.1      6459.5
+
+Slice (state = Haryana):
+skill_course
+Agriculture    50.0
+Carpentry      92.9
+Computer       65.0
+None           36.0
+Tailoring      61.5
+Welding        80.0
+
+Dice (Computer/Welding x North/South):
+                     count   mean
+region skill_course              
+North  Computer         37  0.649
+       Welding          38  0.763
+South  Computer         17  0.765
+       Welding          23  0.696
+
+Pivot (state x course, employment rate %):
+skill_course   Agriculture  Carpentry  Computer  None  Tailoring  Welding
+state                                                                    
+Haryana               50.0       92.9      65.0  36.0       61.5     80.0
+Maharashtra           58.8       71.4      71.4  44.9       58.3     65.4
+Rajasthan             75.0       44.4      75.0  15.8       43.5     81.8
+Tamil Nadu            48.0       70.6      76.5  41.2       58.3     69.6
+Uttar Pradesh         71.0       50.0      64.7  39.1       56.2     75.0
+West Bengal           38.9       62.5      66.7  42.4       41.7     87.5
+
+========================================================================
+STEP 9: EXECUTIVE DASHBOARD
+========================================================================
+Saved charts to /home/claude/topic38_prison_skills_project/outputs/topic38
+
+========================================================================
+EXECUTIVE SUMMARY
+========================================================================
+Data source: synthetic. Best course for employment: Welding (73.6%). Worst: None (37.4%).
+Completing a course raises employment by 35.9 pp. ANOVA on income: p=1.22e-97. Best model: Logistic Regression.
